@@ -1,0 +1,278 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===================== NAVBAR ===================== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.nav-logo img {
+  height: 50px;
+}
+
+.nav-search input {
+  width: 300px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu li {
+  position: relative;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+
+/* Dropdown */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  list-style: none;
+  min-width: 150px;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px;
+  color: #333;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.nav-cart {
+  font-size: 22px;
+}
+
+/* ===================== CARRUSEL ===================== */
+.carousel {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 40px;
+}
+
+.carousel-container {
+  display: flex;
+}
+
+.carousel-container img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* ===================== PRODUCTOS ===================== */
+.products {
+  padding: 40px 30px;
+  background-color: #fff;
+}
+
+.products h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.product-card {
+  background: #fafafa;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card h3 {
+  margin: 15px 0;
+}
+
+.product-card button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* ===================== RESEÑAS ===================== */
+.reviews {
+  padding: 50px 30px;
+  background-color: #f0f0f0;
+}
+
+.reviews h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.reviews-gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.review-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+}
+
+.review-card p {
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* ===================== ALIADOS ===================== */
+.partners {
+  padding: 50px 30px;
+  background-color: #fff;
+}
+
+.partners h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.partners-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.partner {
+  text-align: center;
+  padding: 20px;
+}
+
+.divider {
+  width: 1px;
+  height: 100px;
+  background-color: #ccc;
+}
+
+/* ===================== RESERVA ===================== */
+.reservation {
+  padding: 60px 30px;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+}
+
+.reservation button {
+  margin-top: 20px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 25px;
+  background-color: #fff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 30px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-contact,
+.footer-social {
+  max-width: 250px;
+}
+
+.footer-social a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-top: 5px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .reviews-gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-search input {
+    width: 100%;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .partners-container {
+    flex-direction: column;
+  }
+
+  .divider {
+    width: 80%;
+    height: 1px;
+  }
+}
